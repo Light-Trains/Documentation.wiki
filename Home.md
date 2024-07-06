@@ -4,6 +4,7 @@
 Some general information and hunt discord links
 
 Faloop : https://discord.gg/kQT4NfsemN
+
 Centurio Hunts : https://discord.gg/dZTgnpv
 
 
