@@ -12,3 +12,4 @@ Centurio Hunts : https://discord.gg/dZTgnpv
 - [Macros](https://github.com/Light-Trains/Documentation/wiki/Macros)
 - [Plugins & ACT](https://github.com/Light-Trains/Documentation/wiki/plogons)
 - [Scouting Routes](https://github.com/Light-Trains/Documentation/wiki/Train-scouting-routes)
+- [Bot Commands](https://github.com/Light-Trains/Documentation/wiki/Bot-Commands)
