@@ -1,0 +1,1 @@
+Some detailed info on bot commands and how they work and what to do / not to do
