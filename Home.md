@@ -1,5 +1,13 @@
 # Light DC Hunt train guide
 
-- [a](https://github.com/Light-Trains/Documentation/wiki/a)
-- b
-- c
+
+Some general information and hunt discord links
+
+Faloop : https://discord.gg/kQT4NfsemN
+Centurio Hunts : https://discord.gg/dZTgnpv
+
+
+
+- [Macros](https://github.com/Light-Trains/Documentation/wiki/Macros)
+- [Plugins & ACT](https://github.com/Light-Trains/Documentation/wiki/plogons)
+- [Scouting Routes](https://github.com/Light-Trains/Documentation/wiki/Train-scouting-routes)
