@@ -73,7 +73,7 @@ If you would want to derail a train for an S-Rank, you can use this Macro:
 
 If you would want to spawn a S-Rank with the train, you can use this Macro:  
 `/sh S-Rank spawn attempt - <flag> <wait.2>`  
-`/sh Do not attack the S-Rank when it spawns! It is customary to give a 5 minute window for people to arrive. <wait.2>`
+`/sh Do not attack the S-Rank when it spawns! It is customary to give a 5 minute window for people to arrive.`
 
 ***
 
