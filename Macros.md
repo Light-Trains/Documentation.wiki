@@ -52,7 +52,7 @@ If you prefer to run slow trains, you can combine the Instance Swap and the next
 
 `/sh Thank you for coming to my hunt train! <wait.2>`  
 `/sh If you are interested in hunts and would like to stay informed about trains, join: <wait.2>`  
-`/sh Faloop: https://discord.gg/faloop`  
+`/sh Faloop: https://discord.gg/faloop <wait.2>`  
 `/sh Centurio Hunts: https://discord.gg/dZTgnpv`
 
 _Optional:_ If you want to give credit to the Scout who helped find all the A-ranks, you can add this line to the Macro:  
