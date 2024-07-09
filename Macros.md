@@ -22,29 +22,29 @@ a) **Instances**
 
 During expansion releases and major patches, certain maps may have Instances implemented to reduce load on key zones.
 Therefore, you will need a Macro to handle the Instance swaps. It is strongly recommended to mention the swap of the instance before giving the Hunt location or the Stop location.  
-`/sh Next instance - (instance number).`
+`/sh Next instance - (instance number)`
 
 b) **Hunt Location**
 
-`/sh Next hunt mark - <flag>.`  
+`/sh Next hunt mark - <flag>`  
 
 If you want to add more options and also include a separate Macro announcing the first and last hunt mark:  
-`/sh First hunt mark - <flag>.` and `/sh Last hunt mark - <flag>.`
+`/sh First hunt mark - <flag>.` and `/sh Last hunt mark - <flag>`
 
 c) **Stop Location**
 
 If you like to run slower trains and you would want to use stop locations for people to gather up near the Aetheryte.  
-`/sh Next stop - <flag>.`
+`/sh Next stop - <flag>`
 
 d) **Combining Instances with Locations and Stops**
 
 If you prefer to run fast trains, you can combine the Instance Swap and the next Hunt Location in the same macro:  
 `/sh Next instance - (instance number). <wait.2>`  
-`/sh Next hunt mark - <flag>.`
+`/sh Next hunt mark - <flag>`
 
 If you prefer to run slow trains, you can combine the Instance Swap and the next Stop Location in the same macro:  
 `/sh Next instance - (instance number). <wait.2>`  
-`/sh Next stop - <flag>.`
+`/sh Next stop - <flag>`
 
 ***
 
