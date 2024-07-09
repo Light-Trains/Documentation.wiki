@@ -29,7 +29,7 @@ b) **Hunt Location**
 `/sh Next hunt mark - <flag>`  
 
 If you want to add more options and also include a separate Macro announcing the first and last hunt mark:  
-`/sh First hunt mark - <flag>.` and `/sh Last hunt mark - <flag>`
+`/sh First hunt mark - <flag>` and `/sh Last hunt mark - <flag>`
 
 c) **Stop Location**
 
