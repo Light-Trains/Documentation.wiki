@@ -8,27 +8,27 @@ These routes cover the zones in the DT (Dawntrail) expansion. The maps below det
 
 ### Zone 1
 
-![Zone 1 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182298465566750/zone_1.png)
+![Zone 1 Scouting Route](https://i.imgur.com/ToojlvF.png)
 
 ### Zone 2
 
-![Zone 2 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182298839121990/zone_2.png)
+![Zone 2 Scouting Route](https://i.imgur.com/0wQFIEC.png)
 
 ### Zone 3
 
-![Zone 3 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182299262484610/zone_3.png)
+![Zone 3 Scouting Route](https://i.imgur.com/6FAwzle.png)
 
 ### Zone 4
 
-![Zone 4 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182297329045605/zone_4.png)
+![Zone 4 Scouting Route](https://i.imgur.com/nHgvAzf.png)
 
 ### Zone 5
 
-![Zone 5 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182297731563610/zone_5.png)
+![Zone 5 Scouting Route](https://i.imgur.com/Ai5IuvW.png)
 
 ### Zone 6
 
-![Zone 6 Scouting Route](https://cdn.discordapp.com/attachments/1259173977151111168/1259182298100793379/zone_6.png)
+![Zone 6 Scouting Route](https://i.imgur.com/mDESA6K.png)
 
 ---
 
@@ -36,7 +36,7 @@ These routes cover the zones in the DT (Dawntrail) expansion. The maps below det
 
 These routes were designed for the EW (Endwalker) expansion. The maps below shows the scouting routes.
 
-![EW Scouting Route](https://cdn.discordapp.com/attachments/884351171668619265/932976480126906398/fBzDiqX.png)
+![EW Scouting Route](https://i.imgur.com/Ekvs1T3.png)
 
 ---
 
@@ -44,7 +44,7 @@ These routes were designed for the EW (Endwalker) expansion. The maps below show
 
 These routes cover the SHB (Shadowbringers) expansion. The maps below shows the scouting routes.
 
-![SHB Scouting Route](https://cdn.discordapp.com/attachments/884351171668619265/1066729613256048680/image.png)
+![SHB Scouting Route](https://i.imgur.com/Esg94cv.png)
 
 ---
 
