@@ -1,15 +1,25 @@
-# Light DC Hunt train guide
+# Light Trains Documentation
 
+Welcome to the Light Trains Documentation! Here, you'll find all the information you need to get started with trains on the Light Data Center, including guides, resources, and links to related Discord communities.
 
-Some general information and hunt discord links
+## Useful Links
 
-Faloop : https://discord.gg/kQT4NfsemN
+- **Faloop Discord**: [Join Faloop](https://discord.gg/kQT4NfsemN)
+- **Centurio Hunts Discord**: [Join Centurio Hunts](https://discord.gg/dZTgnpv)
 
-Centurio Hunts : https://discord.gg/dZTgnpv
+## Documentation Contents
 
+- [Quickstart Guide](https://github.com/Light-Trains/Documentation/wiki/Light-Trains-Quickstart-Guide)  
+  Get started quickly with our step-by-step guide.
 
-- [Quick start for new people](https://github.com/Light-Trains/Documentation/wiki/Quick-Start:-A-basic-train-guide)
-- [Macros](https://github.com/Light-Trains/Documentation/wiki/Macros)
-- [Plugins & ACT](https://github.com/Light-Trains/Documentation/wiki/Plugins-&-ACT)
-- [Scouting Routes](https://github.com/Light-Trains/Documentation/wiki/Scouting-Routes)
-- [Bot Commands](https://github.com/Light-Trains/Documentation/wiki/Bot-Commands)
+- [Macros](https://github.com/Light-Trains/Documentation/wiki/Macros)  
+  Find useful macros to use during your trains.
+
+- [Plugins & ACT](https://github.com/Light-Trains/Documentation/wiki/Plugins-&-ACT)  
+  Learn about the best plugins and ACT setups for efficient scouting.
+
+- [Scouting Routes](https://github.com/Light-Trains/Documentation/wiki/Scouting-Routes)  
+  Explore detailed scouting routes to optimize your time.
+
+- [Bot Commands](https://github.com/Light-Trains/Documentation/wiki/Bot-Commands)  
+  Discover all the commands available for managing hunts and more.
