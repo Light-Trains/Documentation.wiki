@@ -92,26 +92,39 @@ Be notified in-game when you stumble upon various marks, using only ACT and not 
 
 **Triggers:**
 
-- **A-Rank DT:**  
-  `AddCombatant 03.*(?i)(Queen Hawk|Nechuciho|The Raintriller|Pkuucha|Rrax Yity'a|Starcrier|Yehehetoaua'pyo|Keheniheyamewi|Heshuala|Urna Variabilis|Sally The Sweeper|Cat's Eye):00:5A:0\d{1,4}:.*`
-  
-- **S-Rank EW:**  
-  `<Trigger R="AddCombatant 03.*(?i)(Ophioneus|Narrow-Rift|Armstrong|Ruminator|Ker):00:5A:0\d{1,4}:.*" SD="S rank, $1" ST="3" CR="F" C="Endwalker Hunt" T="F" TN="" Ta="F" />`
-  
-- **SS-Rank Add EW:**  
-  `<Trigger R="AddCombatant 03.*(?i)(Ker Shroud):00:5A:0\d{1,4}:.*" SD="SS rank add, $1" ST="3" CR="F" C="Endwalker Hunt" T="F" TN="" Ta="F" />`
-  
-- **A-Rank EW:**  
-  `<Trigger R="AddCombatant 03.*(?i)(Hulder|Storsie|Yilan|Sugriva|Minerva|Aegeiros|Mousse Princess|Lunatender Queen|Arch-Eta|Fan Ail|Gurangatch|Petalodus):00:5A:0\d{1,4}:.*" SD="A rank, $1" ST="3" CR="F" C="Endwalker Hunt" T="F" TN="" Ta="F" />`
-  
-- **B-Rank EW:**  
-  `<Trigger R="AddCombatant 03.*(?i)(Iravati|Vajrakumara|Genesis Rock|Daphnia Magna|Ü-u-ü-u|Green Archon|Warmonger|Emperor's Rose|Level Cheater|Oskh Rhei|Yumcax|Shockmaw):00:5A:0\d{1,4}:.*" SD="B Rank, $1" ST="3" CR="F" C="Endwalker Hunt" T="F" TN="" Ta="F" />`
-  
-- **Special Fate EW:**  
-  `<Trigger R="AddCombatant 03.*(?i)(Daivadipa|Chi):00:5A:0\d{1,4}:.*" SD="Special Fate, $1" ST="3" CR="F" C="Endwalker Hunt" T="F" TN="" Ta="F" />`
+- **A Realm Reborn**
+[Triggers for A Realm Reborn](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-arr.xml)
+
+- **Heavensward**
+[Triggers for Heavensward](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-hw.xml)
+
+- **Stormblood**
+[Triggers for Stormblood](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-sb.xml)
+
+- **Shadowbringers**
+[Triggers for Shadowbringers](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-shb.xml)
+
+- **Endwalker**
+[Triggers for Endwalker](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-ew.xml)
+
+- **Dawntrail**
+[Triggers for Dawntrail](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/act-tracker/ffxiv-hunt-dt.xml)
 
 **Usage:**  
-Copy-paste the desired trigger in the bar and click add. ![Image](https://i.imgur.com/0AxWJnQ.png)
+
+- Copy the URL of the tracker you want to add.
+- Open Advanced Combat Tracker (ACT) and go to the **Options** section.  
+  ![ACT Opening](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/images/act_start.png?v13-11-2024)
+- Navigate to the **XML Config Subscriptions** tab on the left side.  
+  ![ACT XML Config Subscriptions](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/images/act_xml-sub.png?v13-11-2024)
+- Paste the previously copied link into the **URL** field (1).
+- Click the **Add/Edit** button (2) to add the tracker to the subscription list.  
+  ![ACT Add Subscription](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/images/act_add-sub.png?v13-11-2024)
+- As the final step, click the **Check Now** button (1) and confirm with **Yes** (2) to add the tracker.  
+  ![ACT Add Subscription 2](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/images/act_add-sub-2.png?v13-11-2024)
+- To verify everything is working correctly, go to the **Custom Triggers** (1) tab.
+- Any tracker that is green (2) is activated and will notify you if you are near a Hunt.  
+  ![ACT Custom Triggers](https://raw.githubusercontent.com/Light-Trains/Documentation/refs/heads/main/files/images/act_custom-triggers.png?v13-11-2024)
 
 ---
 
