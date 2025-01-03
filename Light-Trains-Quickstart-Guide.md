@@ -68,7 +68,7 @@ Welcome to our Discord server! This guide will help you understand how to get st
    The old spreadsheet has been replaced with a proper database.
 
 2. **Expanded Tracking**  
-   The bot now supports Shadowbringers (5), Endwalker (6), and Dawntrail (7) statuses.
+   The bot now supports shouting for all expansions using their respective patch number.
 
 3. **No More `.cancel`**  
    The `.cancel` command is removed. Use the new `.undo` command to remove a status.
@@ -79,7 +79,7 @@ Welcome to our Discord server! This guide will help you understand how to get st
    - **`.reboot`** is used for resetting a server’s status when there’s an in-game maintenance reboot.
 
 5. **Expansion Parameter**  
-   Commands that use an expansion parameter **no longer accept `l`**. Use the version number instead (`5`, `6`, or `7`). The default is **7** (Dawntrail).
+   Commands that use an expansion parameter **no longer accept `l`**. Use the expansion number instead. The default is **7** (Dawntrail).
 
 6. **Time Parameter**  
    All commands that accept a time parameter allow you to set the time up to 9 days in the past or future using a format like:
