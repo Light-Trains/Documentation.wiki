@@ -31,7 +31,7 @@ Welcome to our Discord server! This guide will help you understand how to get st
    Echo the coordinates in-game or refer to the Plugins/Macros documentation for easier methods.
 
 5. **Cleanup**  
-   Once done, delete the message corresponding to the server(s) you managed.
+   Once done, delete the message corresponding to the server(s) you shouted.
 
 ### For Scouts
 
@@ -123,21 +123,21 @@ Below is a simplified list of our updated bot commands. For more details, you ca
 ### Example Workflows
 
 - **Scouting**  
-  1. `\.sc Zodiark`  
+  1. `.sc Zodiark`  
      (Begins scouting Zodiark for Dawntrail by default.)  
-  2. `\.scend Zodiark 5`  
+  2. `.scend Zodiark 5`  
      (Ends scouting Zodiark for Shadowbringers.)
 
 - **Running & Ending**  
-  1. `\.start Zodiark`  
+  1. `.start Zodiark`  
      (Marks a Dawntrail train as running on Zodiark.)  
-  2. `\.end Zodiark`  
+  2. `.end Zodiark`  
      (Ends the train on Zodiark, Dawntrail by default.)
 
 - **Undoing a Mistake**  
-  1. `\.history Zodiark`  
+  1. `.history Zodiark`  
      (Shows the last 10 statuses for Chaos, each with an ID.)  
-  2. `\.undo 12345`  
+  2. `.undo 12345`  
      (Removes the status entry with ID 12345.)
 
 ---
