@@ -21,5 +21,5 @@ Welcome to the Light Trains Documentation! Here, you'll find all the information
 - [Scouting Routes](https://github.com/Light-Trains/Documentation/wiki/Scouting-Routes)  
   Explore detailed scouting routes to optimize your time.
 
-- [Bot Commands](https://github.com/Light-Trains/Documentation/wiki/Bot-Commands)  
-  Discover all the commands available for managing hunts and more.
+- [Instance Manipulation](https://github.com/Light-Trains/Documentation/wiki/Instance-Manipulation)  
+  Guide on how to have your instance always set as one.
