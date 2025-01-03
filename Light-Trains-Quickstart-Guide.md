@@ -69,6 +69,7 @@ Welcome to our Discord server! This guide will help you understand how to get st
 
 2. **Expanded Tracking**  
    The bot now supports shouting for all expansions using their respective patch number.
+   The bot supports scout tracking for 5-7 (Shadowbringers -> Dawntrail). Lower expansions won't work for scout commands.
 
 3. **No More `.cancel`**  
    The `.cancel` command is removed. Use the new `.undo` command to remove a status.
