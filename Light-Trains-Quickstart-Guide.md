@@ -130,14 +130,14 @@ Below is a simplified list of our updated bot commands. For more details, you ca
      (Ends scouting Zodiark for Shadowbringers.)
 
 - **Running & Ending**  
-  1. `.start Zodiark`  
-     (Marks a Dawntrail train as running on Zodiark.)  
+  1. `.start Zodiark 6`  
+     (Marks a Endwalker train as running on Zodiark.)  
   2. `.end Zodiark`  
      (Ends the train on Zodiark, Dawntrail by default.)
 
 - **Undoing a Mistake**  
-  1. `.history Zodiark`  
-     (Shows the last 10 statuses for Chaos, each with an ID.)  
+  1. `.history Zodiark 5`  
+     (Shows the last 10 statuses for Zodiark's Shadowbringers, each with an ID.)  
   2. `.undo 12345`  
      (Removes the status entry with ID 12345.)
 
@@ -153,6 +153,8 @@ Below is a simplified list of our updated bot commands. For more details, you ca
 - `.msh ("message") (expansion)`: Shouts your train with a custom message. No timer is set automatically.  
   Automatically appends:  
   `(Conductor: Discord Nickname)`
+
+> **Tip**: In order to include a timestamp with your .msh command like the 10 minute one usually included in .sh, you can use [this site.](https://shinryin.github.io/discord-timestamps/).
 
 After using `.sh` or `.msh`, a preview embed will appear. If correct, react with a check mark. A doggospin emoji indicates the message is sending. Your initial message will have a check mark once sent, and the preview will be deleted.
 
