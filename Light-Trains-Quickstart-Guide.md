@@ -154,7 +154,7 @@ Below is a simplified list of our updated bot commands. For more details, you ca
   Automatically appends:  
   `(Conductor: Discord Nickname)`
 
-> **Tip**: In order to include a timestamp with your .msh command like the 10 minute one usually included in .sh, you can use [this site.](https://shinryin.github.io/discord-timestamps/).
+> **Tip**: In order to include a timer with your .msh command, you can use [this site](https://shinryin.github.io/discord-timestamps/) and include it.
 
 After using `.sh` or `.msh`, a preview embed will appear. If correct, react with a check mark. A doggospin emoji indicates the message is sending. Your initial message will have a check mark once sent, and the preview will be deleted.
 
